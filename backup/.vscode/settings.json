@@ -1,0 +1,22 @@
+{
+  "claudeCode.environmentVariables": [
+    {
+      "name": "OPENAI_BASE_URL",
+      "value": "http://localhost:8082"
+    },
+    {
+      "name": "ANTHROPIC_BASE_URL",
+      "value": "http://localhost:8082"
+    },
+    {
+      "name": "ANTHROPIC_API_KEY",
+      "value": "local"
+    },
+    {
+      "name": "OPENAI_API_KEY",
+      "value": "local"
+    }
+  ],
+  "claudeCode.claudeProcessWrapper": "/home/anay/.local/bin/claude-ollama",
+  "claudeCode.disableLoginPrompt": true
+}
